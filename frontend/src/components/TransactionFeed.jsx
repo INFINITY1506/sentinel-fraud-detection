@@ -56,7 +56,7 @@ const TransactionFeed = () => {
         };
 
         try {
-            const response = await fetch('http://localhost:8000/predict', {
+            const response = await fetch('http://13.203.222.215:8000/predict', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
@@ -179,8 +179,8 @@ const TransactionFeed = () => {
                             type="submit"
                             disabled={loading}
                             className={`w-full py-3 rounded font-bold tracking-widest uppercase transition-all shadow-lg ${loading
-                                    ? 'bg-slate-800 text-slate-500 cursor-wait'
-                                    : 'bg-gradient-to-r from-violet-600 to-indigo-600 text-white hover:shadow-[0_0_20px_rgba(139,92,246,0.4)] hover:scale-[1.01]'
+                                ? 'bg-slate-800 text-slate-500 cursor-wait'
+                                : 'bg-gradient-to-r from-violet-600 to-indigo-600 text-white hover:shadow-[0_0_20px_rgba(139,92,246,0.4)] hover:scale-[1.01]'
                                 }`}
                         >
                             {loading ? 'Initializing Scan...' : 'Initiate Analysis'}
@@ -201,10 +201,10 @@ const TransactionFeed = () => {
                     <div className="relative z-10">
                         {/* Outer Glow Ring */}
                         <div className={`w-64 h-64 rounded-full border-4 flex items-center justify-center transition-all duration-700 ${!result
-                                ? 'border-slate-700 shadow-[0_0_30px_rgba(255,255,255,0.05)]'
-                                : isHighRisk
-                                    ? 'border-red-500 shadow-[0_0_50px_rgba(239,68,68,0.4)] animate-pulse'
-                                    : 'border-emerald-500 shadow-[0_0_50px_rgba(16,185,129,0.3)]'
+                            ? 'border-slate-700 shadow-[0_0_30px_rgba(255,255,255,0.05)]'
+                            : isHighRisk
+                                ? 'border-red-500 shadow-[0_0_50px_rgba(239,68,68,0.4)] animate-pulse'
+                                : 'border-emerald-500 shadow-[0_0_50px_rgba(16,185,129,0.3)]'
                             }`}>
                             {/* Inner Ring */}
                             <div className={`w-56 h-56 rounded-full border border-dashed flex items-center justify-center bg-slate-950/50 backdrop-blur-sm ${!result ? 'border-slate-700' : isHighRisk ? 'border-red-500/50' : 'border-emerald-500/50'
