@@ -1,8 +1,8 @@
 # Sentinel - Enterprise Fraud Detection System
 
-Sentinel is a real-time fraud detection dashboard designed for enterprise security operations. It leverages machine learning (XGBoost) to analyze transaction patterns and identify high-risk activity instantly.
+Sentinel https://shorturl.at/agWuw is a real-time fraud detection dashboard designed for enterprise security operations. It leverages machine learning (XGBoost) to analyze transaction patterns and identify high-risk activity instantly.
 
-![Sentinel Dashboard](https://via.placeholder.com/800x400?text=Sentinel+Dashboard+Preview)
+![Sentinel Dashboard]
 
 ## 🏗 Architecture
 
