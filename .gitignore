@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# JavaScript / Node
+node_modules/
+dist/
+.DS_Store
+
+# Secrets and Keys
+*.pem
+*.key
+*.cert
+secrets.json
+
+# IDEs
+.vscode/
+.idea/
+
+# Data (Large files)
+*.csv
+*.parquet
+*.h5
+
+# Keep .pkl as requested (Model)
+!fraud_model.pkl

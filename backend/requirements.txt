@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+redis
+xgboost
+pandas
+scikit-learn
